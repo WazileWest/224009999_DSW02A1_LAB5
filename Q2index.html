@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/javascript" src="Q2.js"></script>
+    <link href="Q2.css" rel="stylesheet" type="text/css" />
+    <title>Document</title>
+</head>
+<body>
+    <h1>Mr. Surname Blender</h1>
+<div>
+<span>Surname:</span>
+<input id="surname" type="text" size="20" />
+</div>
+<div>
+<span>Font:</span>
+<select id="font">
+<option>Arial</option>
+<option>Comic Sans MS</option>
+<option>Times New Roman</option>
+</select>
+</div>
+<div>
+<span>Position:</span>
+<input id="sequential" surname="pos" type="radio" value="seq" checked="checked" />Sequential
+<input id="random" surname="pos" type="radio" value="rand" /> Random
+<input id="reverse" surname="pos" type="radio" value="rev" /> Reverse
+<div>
+    <span>Color:</span>
+    <input type="color" id="colorPicker" value="#000000">
+</div>
+
+<div>
+    <span>Font Size:</span>
+    <input type="number" id="fontSize" value="16" min="10" max="100">
+</div>
+
+<div>
+    <button onclick="blendSurname()">Blend Now</button>
+</div>
+
+<div id="output" style="width: 400px; height: 150px; border: 1px solid black; position: relative;"></div>
+<div></div>
+</body>
+</html>
